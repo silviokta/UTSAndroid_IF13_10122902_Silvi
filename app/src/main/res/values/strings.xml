@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">UTSAndroid_IF13_10122990_Silvi</string>
+    <string name="title_form">Form Pengisian Data</string>
+    <string name="title_hasil">Hasil Pengisian Data Tes</string>
+    <string name="info_text">Form berikut ini bertujuan untuk memberikan informasi kepada petugas agar cepat mudah dilaporkan</string>
+
+    <string name="jenis_tes">Jenis Tes</string>
+    <string name="rapid_antigen">Rapid Antigen</string>
+    <string name="pcr">PCR</string>
+    <string name="tanggal_terkonfirmasi">Tanggal Terkonfirmasi</string>
+    <string name="pilih_tanggal">Pilih Tanggal</string>
+    <string name="err_fmt_tanggal">Format tanggal harus dd/MM/yyyy</string>
+    <string name="nik">NIK</string>
+    <string name="hint_nik">Masukkan NIK</string>
+    <string name="nama">Nama</string>
+    <string name="hint_nama">Masukkan nama</string>
+    <string name="tanggal_lahir">Tanggal Lahir</string>
+    <string name="jenis_kelamin">Jenis Kelamin</string>
+    <string name="laki">Laki-laki</string>
+    <string name="perempuan">Perempuan</string>
+    <string name="hubungan">Hubungan Dengan Anda</string>
+    <string name="orgt">Orangtua</string>
+    <string name="suami_istri">Suami/Istri</string>
+    <string name="anak">Anak</string>
+    <string name="kerabat">Kerabat Lainnya</string>
+
+    <string name="agree_text">Dengan ini saya menyetujui bahwa data yang saya isikan adalah benar</string>
+
+    <string name="dapatkan_akses">Dapatkan Akses</string>
+    <string name="simpan">Simpan</string>
+    <string name="ubah">Ubah</string>
+    <string name="ok">OK</string>
+
+    <string name="akses_berhasil_title">Berhasil Mendapatkan Akses</string>
+    <string name="akses_berhasil_desc">Silahkan tap tombol di bawah untuk memulai mengisi form Lapor Kesehatan Harian.</string>
+    <string name="cd_success">Ilustrasi sukses</string>
+
+    <string name="msg_form_invalid">Mohon lengkapi semua field dengan benar dan centang persetujuan.</string>
+</resources>

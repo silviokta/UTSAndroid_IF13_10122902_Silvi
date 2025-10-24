@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/inputFragment">
+
+    <fragment
+        android:id="@+id/inputFragment"
+        android:name="edu.silviokta.utsandroid_if13_10122990_silvi.view.InputFragment"
+        android:label="Form" />
+
+    <fragment
+        android:id="@+id/outputFragment"
+        android:name="edu.silviokta.utsandroid_if13_10122990_silvi.view.OutputFragment"
+        android:label="Hasil" />
+</navigation>
